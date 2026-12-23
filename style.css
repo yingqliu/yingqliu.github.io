@@ -8,7 +8,8 @@ h1,h2,h3,p,ul,ol,figure,table,dl,dd{margin:0;padding:0}
 ul,ol{list-style:none}
 a,.go{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
 a:focus-visible{outline:3px solid var(--dat);outline-offset:4px}
-input[type=radio]{position:absolute;opacity:0;pointer-events:none}
+/* fixed: focusing a hidden radio must not scroll the page to it */
+input[type=radio]{position:fixed;top:50%;left:50%;opacity:0;pointer-events:none}
 .w{max-width:1200px;margin:0 auto;padding:0 clamp(18px,3vw,36px)}
 .c{--c:var(--con)}.d{--c:var(--dat)}
 h1{font-size:clamp(2.5rem,6.6vw,5.2rem);line-height:1;letter-spacing:-.035em;font-weight:800}
