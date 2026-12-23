@@ -181,3 +181,5 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px
 .pan h3{font-size:clamp(1.55rem,2.45vw,2.1rem);margin-top:8px}
 @media(min-width:1001px){.dial{width:340px;justify-self:center}.cmp .about{align-self:center}.cmp h2{max-width:16ch}.hint{margin:40px 0 54px}}
 @media(max-width:1000px){.hint{order:3}.find{grid-column:1/-1;order:5;margin:48px auto 0;min-height:255px}}
+
+@media(max-width:480px){.tabs{gap:0 14px;justify-content:space-between;flex-wrap:nowrap}.tabs a{font-size:15px;white-space:nowrap}}
