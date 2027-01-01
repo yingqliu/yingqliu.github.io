@@ -1,1 +1,7 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path fill='#c8450f' d='M32 10C18 10 9 20 9 38h23zM4 40h28v9H4z'/><path fill='#2540c4' d='M32 10c14 0 23 10 23 28H32zM32 40h28v9H32z'/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <linearGradient id="split" gradientUnits="userSpaceOnUse" x1="76" y1="70" x2="84" y2="90">
+    <stop offset=".5" stop-color="#C8450F"/>
+    <stop offset=".5" stop-color="#2540C4"/>
+  </linearGradient>
+  <path fill="url(#split)" d="M26 87 2 46A16 16 0 0 1 30 31L42 58 53 31A14 15 0 0 1 78 44L58 87V122a16 16 0 0 1-32 0ZM90 37a15 15 0 0 1 30 0v71h25a15 15 0 0 1 0 30h-40a15 15 0 0 1-15-15Z"/>
+</svg>
